@@ -52,7 +52,7 @@ for(site_name in site_names){
     levels(r) <- classes
   }
   
-  ## now crop the outside edges so we get rid of the NA pixels around the edges that are not reclassed as forest
+  ## now crop the outside edges so we get rid of the NA pixels around the edges that are now reclassed as forest
   ## only actual treed pixels = 6 remain in the survey
   r = crop(r, valid_site_area, mask = T)
   writeRaster(r, filename = out_path, overwrite = T)
